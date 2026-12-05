@@ -1,0 +1,10 @@
+disease,model,cv_roc_auc,cv_std,test_accuracy,test_roc_auc,test_recall,test_precision,test_f1
+diabetes,Logistic Regression,0.8351,0.0124,0.6818,0.7831,0.6296,0.5397,0.5812
+diabetes,Random Forest,0.8383,0.0229,0.7273,0.8278,0.7778,0.5833,0.6667
+diabetes,Ensemble (API),,,0.7143,0.8128,0.7407,0.5714,0.6452
+heart,Logistic Regression,0.9306,0.0344,0.8525,0.9058,0.8485,0.875,0.8615
+heart,Random Forest,0.914,0.0479,0.7869,0.8636,0.7879,0.8125,0.8
+heart,Ensemble (API),,,0.8197,0.8929,0.8182,0.8438,0.8308
+kidney,Logistic Regression,0.9389,0.0265,0.7917,0.9067,0.7925,0.913,0.8485
+kidney,Random Forest,0.9769,0.0233,0.9028,0.9613,0.9057,0.96,0.932
+kidney,Ensemble (API),,,0.9167,0.9613,0.9245,0.9608,0.9423
