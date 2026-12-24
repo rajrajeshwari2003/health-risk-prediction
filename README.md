@@ -81,4 +81,4 @@ curl -X POST http://localhost:8000/predict/kidney -H "Content-Type: application/
 
 ## Author
 
-**Rajrajeshwari Khatawate** · [GitHub](https://github.com/rajrajeshwari2003) · [LinkedIn](https://www.linkedin.com/in/rajrajeshwari-khatawate-/) · [Portfolio](https://rajrajeshwari2003.github.io)
+**Rajrajeshwari Khatawate** · [GitHub](https://github.com/rajrajeshwari2003) · [LinkedIn](https://www.linkedin.com/in/rajrajeshwari-khatawate/) · [Portfolio](https://rajrajeshwari2003.github.io)
